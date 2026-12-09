@@ -71,7 +71,13 @@ jobs:
                   targetCompatibility JavaVersion.VERSION_17
               }
           }
-          cat <<'EOF' > app/proguard-rules.pro
+
+          dependencies {
+              implementation 'androidx.appcompat:appcompat:1.7.0'
+              implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+          }
+          EOF
+                    cat <<'EOF' > app/proguard-rules.pro
           EOF
 
           cat <<'EOF' > app/src/main/AndroidManifest.xml
@@ -177,10 +183,4 @@ jobs:
         with:
           name: app-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-          
-          dependencies {
-              implementation 'androidx.appcompat:appcompat:1.7.0'
-              implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
-          }
-          EOF
           
