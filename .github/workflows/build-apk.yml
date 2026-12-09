@@ -77,8 +77,7 @@ jobs:
               implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
           }
           EOF
-
-          cat <<'EOF' > app/proguard-rules.pro
+                    cat <<'EOF' > app/proguard-rules.pro
           EOF
 
           cat <<'EOF' > app/src/main/AndroidManifest.xml
